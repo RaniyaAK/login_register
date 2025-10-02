@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{% endblock %}
+
+
+{% block content %}
+<div class="login" >
+    <h1>Login</h1>
+    {% if error %}
+      <p style="color: red; text-align: center;">{{ error }}</p>
+    {% endif %}
+    <form action="{% url 'login' %}" method="post">
+        {% csrf_token %}
+                
+         <input type="text" name="username" placeholder="Username" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+        <span class="signup-link">
+            Don't have an account?<a href="{% url 'register' %}"> Sign up</a>
+        </span>
+</div>
+
+
+    </form>
+</div>
+{% endblock %}
+             
+           
