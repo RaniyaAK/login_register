@@ -1,4 +1,4 @@
-{% extends "master.html" %}
+{% extends "base.html" %}
 {% load static %}
 
 {% block title %}{% endblock %}
@@ -17,8 +17,8 @@
             <input type="password" name="password" placeholder="Password" required>
             <button type="submit">Login</button>
         </form>
-        <span class="signup-link">
-            Don't have an account?<a href="{% url 'register' %}"> Sign up</a>
+        <span class="link">
+            Don't have an account?<a href="{% url 'register' %}"> Signup</a>
         </span>
 </div>
 

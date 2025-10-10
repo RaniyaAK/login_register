@@ -5,8 +5,8 @@
 
 
 {% block content %}   
-    <div class="register-box">
-        <h1>Register</h1>
+    <div class="register">
+        <h1>Create Account</h1>
         {% if error %}
          <p style= "color: red; text-align:center;">{{ error }}</p>
         {% endif %}
@@ -16,9 +16,9 @@
             <input type="email" name="email" placeholder="Email" required>
             <input type="password" name="password" placeholder="Password" required>
             <input type="password" name="confirm_password" placeholder="Confirm Password" required>
-            <button type="submit">Register</button>
+            <button type="submit">Signup</button>
         </form>
-        <span class="login-link">
+        <span class="link">
             Already have an account? <a href="{% url 'login' %}">Login</a>
         </span>
     </div>

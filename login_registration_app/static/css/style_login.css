@@ -1,9 +1,9 @@
-
+/* --- Body and Container --- */
 body {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-family: sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.5;
     min-height: 100vh;
     background: #f3f3f3;
@@ -11,59 +11,86 @@ body {
     margin: 0;
 }
 
-.main {
+.login,.register{
     background-color: #fff;
     border-radius: 15px;
     box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
-    padding: 10px 20px;
-    transition: transform 0.2s;
-    width: 500px;
+    padding: 30px 40px;
+    width: 400px;
     text-align: center;
+    box-sizing: border-box;
 }
 
+/* --- Title --- */
 h1 {
-    color:black;
+    color: #111;
     text-align: center;
+    margin-bottom: 25px;
 }
 
-label {
-    display: block;
-    width: 100%;
-    margin-top: 10px;
-    margin-bottom: 5px;
-    text-align: left;
-    color: #555;
-    font-weight: bold;
-}
-
+/* --- Input Fields --- */
 input {
     display: block;
     width: 100%;
     margin-bottom: 15px;
-    padding: 10px;
+    padding: 12px;
     box-sizing: border-box;
     border: 1px solid #ddd;
-    border-radius: 5px;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
 }
 
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 8px rgba(37, 99, 235, 0.4);
+    outline: none;
+}
+
+/* --- Submit Button --- */
 button {
     padding: 15px;
     border-radius: 10px;
-    margin-top: 15px;
-    margin-bottom: 15px;
+    margin-top: 10px;
     border: none;
     color: white;
     cursor: pointer;
     background-color: #2563eb;
     width: 100%;
     font-size: 16px;
+    transition: background-color 0.3s ease;
 }
 
-.wrap {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+button:hover {
+    background-color: #1e4bb8;
 }
-a{
-    text-decoration: none
+
+/* --- Error Messages --- */
+p {
+    color: red;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* --- Signup Link --- */
+.link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #555; /* normal text */
+}
+
+.link a {
+    color:black; /* matches login button */
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+    margin-left: 5px;
+}
+
+.link a:hover {
+    /* border-bottom: 2px solid #2563eb; */
+    color: #2563eb;
 }
